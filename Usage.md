@@ -1,7 +1,3 @@
-Welcome to the StripMini wiki!
-
-# Usage
-
 ### Format
 `node stripmini.js <js||css> <source_path> <destination_path>`
 
